@@ -1,6 +1,10 @@
 [Welcome to the solarpotential_aibolem wiki!
 ](https://github.com/aibolem/solarpotential/wiki/Home)
 
+lokalt: D:\KIM\I_VICE_13\github_clones_vi_disk\earthquake-simulation-tools
+
+lokalt2:  G:\Clones_github\solarpotential
+
 https://github.com/aibolem/solarpotential/releases/tag/1.0
 
 https://www.mlit.go.jp/plateau/file/libraries/doc/plateau_tech_doc_0030_ver01.pdf
