@@ -8,6 +8,11 @@ https://barionleg.github.io/SolarPotential/manual/devMan.html
 
 <img width="942" height="434" alt="image" src="https://github.com/user-attachments/assets/fa5a26ea-b62c-4b1b-96d9-567789019980" />
 
+https://barionleg.github.io/SolarPotential/manual/userMan.html
+
+<img width="856" height="446" alt="image" src="https://github.com/user-attachments/assets/50486466-b109-426f-a858-57383bbda841" />
+
+
 https://learn.microsoft.com/en-us/visualstudio/releases/2019/history
 
 # Система поддержки продвижения углеродно-нейтральных мер <!-- Пожалуйста, напишите название объекта OSS.Пожалуйста, придайте большое значение простоте понимания и назовите его как можно подробнее на японском языке.В случае английского названия, пожалуйста, напишите объяснение на японском с помощью (). _BOS_-->
